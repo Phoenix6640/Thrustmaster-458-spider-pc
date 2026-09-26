@@ -1,5 +1,9 @@
 # Thrustmaster Ferrari 458 Spider -- PC Compatibility
 
+
+Recommended: For the Thrustmaster Ferrari 458 Spider, I would recommend using https://github.com/SauceageTF/458-Thrustmaster-Bridge instead. Unlike this project, it can run in the background without requiring its main window to remain in the foreground while you play.
+
+
 A small Windows tool that makes the Thrustmaster Ferrari 458 Spider Racing Wheel (and other "Xbox-only" racing wheels) usable in PC games.
 
 It reads the wheel through Windows' native Xbox racing-wheel API and exposes it to games as a standard virtual Xbox 360 controller (via [ViGEmBus](https://github.com/nefarius/ViGEmBus)). Any game that supports an Xbox controller will then see your wheel.
